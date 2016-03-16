@@ -1,1 +1,1 @@
-new customer
+[new customer](google.com)
